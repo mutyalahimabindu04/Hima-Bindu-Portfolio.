@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hima Bindu | Portfolio</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header>
+    <h2>HIMA BINDU</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+<section id="home">
+
+    <img src="{{ url_for('static', filename='profile.jpeg') }}"
+         class="profile-img" alt="My Photo">
+
+    <h1>Hima Bindu</h1>
+
+    <h2>CSE - AI & ML Student</h2>
+
+    <p>
+        Second Year B.Tech Student | Aspiring Software Developer
+    </p>
+
+    <a href="{{ url_for('static', filename='Hima_Bindu_Mutyala_Resume.pdf') }}"
+       target="_blank" class="btn">
+        View Resume
+    </a>
+
+    <a href="{{ url_for('static', filename='Hima_Bindu_Mutyala_Resume.pdf') }}"
+       download class="btn">
+        Download Resume
+    </a>
+
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about">
+
+    <h1>About Me</h1>
+
+    <div class="card">
+
+        <p>
+            I am Hima Bindu, a second-year B.Tech student
+            at Parul University, specializing in
+            Computer Science and Engineering with
+            Artificial Intelligence and Machine Learning.
+
+            I am interested in programming, technology,
+            web development and learning new skills.
+
+            I am a hardworking, dedicated and quick learner
+            who enjoys exploring new opportunities.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- EDUCATION SECTION -->
+<section id="education">
+
+    <h1>My Education</h1>
+
+    <div class="card">
+        <h2>01. B.Tech</h2>
+        <p>University: Parul University</p>
+        <p>Branch: CSE - AI & ML</p>
+        <p>Year: Second Year</p>
+        <p>CGPA: 7.3</p>
+    </div>
+
+    <div class="card">
+        <h2>02. Intermediate</h2>
+        <p>College: Sasi junior college</p>
+        <p>Group: MPC</p>
+        <p>Marks: 899</p>
+    </div>
+
+    <div class="card">
+        <h2>03. Schooling</h2>
+        <p>School: Bhashyam School</p>
+        <p>Location: Tanuku, West Godavari</p>
+        <p>Marks: 472</p>
+    </div>
+
+</section>
+
+<!-- SKILLS SECTION -->
+<section id="skills">
+
+    <h1>My Technical Skills</h1>
+
+    <div class="skills-list">
+        <span>C</span>
+        <span>C++</span>
+        <span>Python</span>
+        <span>HTML</span>
+        <span>CSS</span>
+    </div>
+
+</section>
+
+<!-- CERTIFICATES SECTION -->
+<section id="certificates">
+    <h2>My Certificates</h2>
+    <p>My Learning Journey & Achievements</p>
+
+    <div class="certificate-list">
+
+        <a href="{{ url_for('static', filename='AI Skills.jpeg') }}" target="_blank">
+            1. AI Skills Certificate
+        </a>
+
+        <a href="{{ url_for('static', filename='Generative AI and Prompt Engineering.jpeg') }}" target="_blank">
+            2. Generative AI and Prompt Engineering
+        </a>
+
+        <a href="{{ url_for('static', filename='Prompt Engineering.jpeg') }}" target="_blank">
+            3. Prompt Engineering Certificate
+        </a>
+
+        <a href="{{ url_for('static', filename='Python.jpeg') }}" target="_blank">
+            4. Python Certificate
+        </a>
+
+        <a href="{{ url_for('static', filename='Red Hat 124.jpeg') }}" target="_blank">
+            5. Red Hat 124 Certificate
+        </a>
+
+        <a href="{{ url_for('static', filename='Red Hat 134.jpeg') }}" target="_blank">
+            6. Red Hat 134 Certificate
+        </a>
+
+    </div>
+</section>
+
+
+<!-- PROJECTS SECTION -->
+<section id="projects">
+
+    <h1>My Projects</h1>
+
+    <div class="card">
+        <h2>Personal Portfolio Website</h2>
+        <p>
+            A personal portfolio created using
+            HTML, CSS and Python Flask.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Python Mini Projects</h2>
+        <p>
+            Basic Python programming projects
+            and problem-solving programs.
+        </p>
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact">
+
+    <h1>Contact Me</h1>
+
+    <div class="card">
+
+        <p>
+            Email:
+            <a href="mailto:mutyalahimabindu04@gmail.com"
+             target="_blank">mutyalahimabindi04@gmail.com
+            </a>
+        </p>
+
+        <p>
+            LinkedIn:
+            <a href="https://www.linkedin.com/"
+            target="_blank">https://www.linkedin.com/in/mutyala-himabindu-956763419</a>
+        </p>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/"
+            target="_blank">github.com/mutyalahimabindu04</a>
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Hima Bindu | Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
